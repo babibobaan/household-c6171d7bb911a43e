@@ -18,7 +18,7 @@ body{background:var(--ivory);color:var(--ink);font-family:var(--sans);-webkit-fo
 .hero h1{font-family:var(--serif);font-weight:400;font-size:56px;line-height:1.05;margin-top:12px}
 .hero h1 em{color:#e5d9c6}
 main{max-width:1180px;margin:0 auto;padding:56px 40px 72px}
-.tiles{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
 a.tile{background:var(--paper);padding:38px 34px 32px;color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:14px;min-height:280px;transition:background .2s}
 a.tile:hover{background:#fff}
 .tile .idx{font-family:var(--serif);color:var(--muted);font-size:15px}
@@ -27,6 +27,7 @@ a.tile:hover{background:#fff}
 .tile .go{margin-top:auto;font-size:11px;letter-spacing:.24em;text-transform:uppercase;border-top:1px solid var(--line);padding-top:14px;display:flex;justify-content:space-between}
 footer{color:var(--muted);font-size:12px;margin-top:36px;line-height:1.6}
 @media (max-width:800px){.hero .inner{grid-template-columns:minmax(0,1fr);gap:0;min-height:0}.hero .img{order:-1;min-height:260px;margin:0 -22px}.hero .copy{padding:36px 0 40px}.hero .inner,main{padding-left:22px;padding-right:22px}.hero h1{font-size:40px}.tiles{grid-template-columns:1fr}a.tile{min-height:220px}}
+@media (max-width:1100px){.tiles{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -48,6 +49,12 @@ footer{color:var(--muted);font-size:12px;margin-top:36px;line-height:1.6}
       <h2>Cashflow</h2>
       <p>Every account, where money comes in and leaves, and what the next twelve months look like if nothing changes, with or without our spending plan.</p>
       <span class="go"><span>Balances as of 26 Sep 2026</span><span>Open →</span></span>
+    </a>
+    <a class="tile" href="plan.html">
+      <span class="idx">03</span>
+      <h2>¥300,000 plan</h2>
+      <p>The card budget itself: what stays, what comes down, and seven rules that hold the cap without relying on willpower.</p>
+      <span class="go"><span>¥412,264 → ¥292,839</span><span>Open →</span></span>
     </a>
   </div>
   <footer>Private household pages. Figures come from the Amex export, the bank aggregator, Monex and the Cashflow Analysis sheet.</footer>
