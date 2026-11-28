@@ -60,15 +60,15 @@ section{padding:80px 0;border-bottom:1px solid var(--line)}
 
 .two{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
 
-.plot{position:relative;height:260px;display:flex;align-items:flex-end;gap:22px;border-bottom:1px solid var(--ink);margin-top:28px}
+.plot{position:relative;height:260px;display:flex;align-items:flex-end;gap:8px;border-bottom:1px solid var(--ink);margin-top:28px}
 .tline{position:absolute;left:0;right:0;border-top:1px dashed var(--clay);z-index:1}
 .tline span{position:absolute;right:0;top:-18px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--clay)}
 .col{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative;z-index:2}
 .col .bar{width:100%;background:var(--ink)}
 .col.close .bar{background:var(--olive)}
 .col .v{font-size:12px;margin-bottom:8px;color:var(--ink2)}
-.mlabels{display:flex;gap:22px;margin-top:10px}
-.mlabels span{flex:1;text-align:center;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.mlabels{display:flex;gap:8px;margin-top:10px}
+.mlabels span{flex:1;text-align:center;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .caption{margin-top:18px;color:var(--ink2);font-size:13px}
 
 .cuts{display:flex;flex-direction:column;gap:14px;margin-top:8px}
@@ -109,8 +109,8 @@ section{padding:80px 0;border-bottom:1px solid var(--line)}
 .allow p{color:var(--ink2);font-size:14px;margin-top:auto}
 .splitbar{display:flex;height:36px;margin:28px 0 10px}
 .splitbar div{display:flex;align-items:center;padding:0 14px;color:var(--ivory);font-size:12px;letter-spacing:.08em}
-.splitbar .k{background:var(--ink);width:37%}
-.splitbar .i{background:var(--sepia);width:63%}
+.splitbar .k{background:var(--ink)}
+.splitbar .i{background:var(--sepia)}
 .split-legend{display:flex;justify-content:space-between;font-size:13px;color:var(--ink2)}
 .agree{margin-top:28px;padding-top:22px;border-top:1px solid var(--line);color:var(--ink2);max-width:720px}
 
@@ -165,56 +165,61 @@ footer a{color:var(--sepia)}
   <div class="hero-copy">
     <div class="eyebrow">Keigo &amp; Isadora · Card plan</div>
     <h1>The card, at<br><em>¥300,000.</em></h1>
-    <p class="lede">Built from the Amex charges of January through April 2026. Tax, the business bill and furusato nozei are left out. The plan lands at ¥292,839, with ¥7,161 of room under the cap.</p>
+    <p class="lede">Built from the ten full months, January through October 2026. Tax, the business bill and furusato nozei are left out. The same targets now add up to ¥322,688, which is ¥22,688 over the cap. Medical care, and a few one-off months, are left whole.</p>
     <div class="kpis">
-      <div class="kpi"><div class="v num">¥412,264</div><div class="l">Now, per month</div></div>
-      <div class="kpi good"><div class="v num">¥292,839</div><div class="l">The plan</div></div>
-      <div class="kpi cut"><div class="v num">−¥119,425</div><div class="l">Monthly cut</div></div>
-      <div class="kpi"><div class="v num">¥7,161</div><div class="l">Room under ¥300k</div></div>
+      <div class="kpi"><div class="v num">¥440,542</div><div class="l">Now, per month</div></div>
+      <div class="kpi good"><div class="v num">¥322,688</div><div class="l">The plan</div></div>
+      <div class="kpi cut"><div class="v num">−¥117,854</div><div class="l">Monthly cut</div></div>
+      <div class="kpi cut"><div class="v num">¥22,688</div><div class="l">Over the cap</div></div>
     </div>
   </div>
   <div class="hero-img" role="img" aria-label="Sense Tokyo"></div>
 </div></header>
 
 <div class="note"><div class="wrap">
-  <strong>A lower starting point.</strong>
-  <p>The spreadsheet had been using ¥453,597. The raw file averages ¥412,264 once the annual fees are spread over the year. The distance to ¥300,000 is ¥112,264.</p>
+  <strong>Ten months, not four.</strong>
+  <p>January to April averaged ¥412,264. January to October averages ¥440,542. The distance to ¥300,000 is ¥140,542. Beauty is already under ¥30,000. Medical care is higher, and it stays protected.</p>
 </div></div>
 
 <section><div class="wrap">
   <div class="sec-head">
     <div class="idx">01 — The months</div>
-    <div><h2>April already came close.</h2><p>Yen per month of living spend on the card. The dashed line is the cap.</p></div>
+    <div><h2>June was the closest.</h2><p>Yen per month of living spend on the card. The dashed line is the cap.</p></div>
   </div>
   <div class="plot">
-    <div class="tline" style="bottom:63.8%"><span>¥300,000</span></div>
-    <div class="col"><div class="v num">¥434k</div><div class="bar" style="height:92.2%"></div></div>
-    <div class="col"><div class="v num">¥379k</div><div class="bar" style="height:80.5%"></div></div>
-    <div class="col"><div class="v num">¥470k</div><div class="bar" style="height:100%"></div></div>
-    <div class="col close"><div class="v num">¥321k</div><div class="bar" style="height:68.3%"></div></div>
+    <div class="tline" style="bottom:53.0%"><span>¥300,000</span></div>
+    <div class="col"><div class="v num">¥434k</div><div class="bar" style="height:76.7%"></div></div>
+    <div class="col"><div class="v num">¥379k</div><div class="bar" style="height:67.0%"></div></div>
+    <div class="col"><div class="v num">¥470k</div><div class="bar" style="height:83.1%"></div></div>
+    <div class="col"><div class="v num">¥321k</div><div class="bar" style="height:56.8%"></div></div>
+    <div class="col"><div class="v num">¥478k</div><div class="bar" style="height:84.4%"></div></div>
+    <div class="col close"><div class="v num">¥313k</div><div class="bar" style="height:55.3%"></div></div>
+    <div class="col"><div class="v num">¥566k</div><div class="bar" style="height:100.0%"></div></div>
+    <div class="col"><div class="v num">¥495k</div><div class="bar" style="height:87.6%"></div></div>
+    <div class="col"><div class="v num">¥436k</div><div class="bar" style="height:77.1%"></div></div>
+    <div class="col"><div class="v num">¥401k</div><div class="bar" style="height:70.9%"></div></div>
   </div>
-  <div class="mlabels"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span></div>
-  <p class="caption">January ¥433,602 · February ¥378,829 · March ¥470,321 · April ¥321,293. April is the olive bar.</p>
+  <div class="mlabels"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span></div>
+  <p class="caption">The olive bar is June, ¥312,718. July was the high month, with IKEA and a dinner. November 1–27 is in the file and not in this average.</p>
 </div></section>
 
 <section><div class="wrap">
   <div class="sec-head">
     <div class="idx">02 — The cut</div>
-    <div><h2>Twelve lines, one direction.</h2><p>Fashion, Amazon, apps and ads are most of the ¥119,425. Groceries barely move. Medical care does not move at all.</p></div>
+    <div><h2>Where the cut comes from.</h2><p>Fashion, Amazon, ads and the home line are most of the ¥117,854. Groceries barely move. Medical care does not move at all.</p></div>
   </div>
   <div class="cuts">
-    <div class="cut"><span class="nm">Fashion</span><span class="amt num">−¥23,777</span><span class="track"><i style="width:100%"></i></span></div>
-    <div class="cut"><span class="nm">Amazon</span><span class="amt num">−¥19,321</span><span class="track"><i style="width:81%"></i></span></div>
-    <div class="cut"><span class="nm">Apps</span><span class="amt num">−¥16,596</span><span class="track"><i style="width:70%"></i></span></div>
-    <div class="cut"><span class="nm">Social ads</span><span class="amt num">−¥15,760</span><span class="track"><i style="width:66%"></i></span></div>
-    <div class="cut"><span class="nm">Department stores</span><span class="amt num">−¥12,484</span><span class="track"><i style="width:53%"></i></span></div>
-    <div class="cut"><span class="nm">Drugstore</span><span class="amt num">−¥10,179</span><span class="track"><i style="width:43%"></i></span></div>
-    <div class="cut"><span class="nm">Beauty</span><span class="amt num">−¥8,225</span><span class="track"><i style="width:35%"></i></span></div>
-    <div class="cut"><span class="nm">Travel</span><span class="amt num">−¥6,852</span><span class="track"><i style="width:29%"></i></span></div>
-    <div class="cut"><span class="nm">Home</span><span class="amt num">−¥5,514</span><span class="track"><i style="width:23%"></i></span></div>
-    <div class="cut"><span class="nm">Groceries</span><span class="amt num">−¥5,040</span><span class="track"><i style="width:21%"></i></span></div>
-    <div class="cut"><span class="nm">Transport</span><span class="amt num">−¥4,038</span><span class="track"><i style="width:17%"></i></span></div>
-    <div class="cut"><span class="nm">Utilities</span><span class="amt num">−¥1,639</span><span class="track"><i style="width:7%"></i></span></div>
+    <div class="cut"><span class="nm">Fashion</span><span class="amt num">−¥25,403</span><span class="track"><i style="width:100%"></i></span></div>
+    <div class="cut"><span class="nm">Amazon</span><span class="amt num">−¥20,158</span><span class="track"><i style="width:79%"></i></span></div>
+    <div class="cut"><span class="nm">Social ads</span><span class="amt num">−¥16,855</span><span class="track"><i style="width:66%"></i></span></div>
+    <div class="cut"><span class="nm">Home</span><span class="amt num">−¥16,628</span><span class="track"><i style="width:65%"></i></span></div>
+    <div class="cut"><span class="nm">Apps</span><span class="amt num">−¥14,310</span><span class="track"><i style="width:56%"></i></span></div>
+    <div class="cut"><span class="nm">Drugstore</span><span class="amt num">−¥12,216</span><span class="track"><i style="width:48%"></i></span></div>
+    <div class="cut"><span class="nm">Department stores</span><span class="amt num">−¥6,384</span><span class="track"><i style="width:25%"></i></span></div>
+    <div class="cut"><span class="nm">Groceries</span><span class="amt num">−¥6,126</span><span class="track"><i style="width:24%"></i></span></div>
+    <div class="cut"><span class="nm">Utilities</span><span class="amt num">−¥3,715</span><span class="track"><i style="width:15%"></i></span></div>
+    <div class="cut"><span class="nm">Transport</span><span class="amt num">−¥3,405</span><span class="track"><i style="width:13%"></i></span></div>
+    <div class="cut"><span class="nm">Travel</span><span class="amt num">−¥2,654</span><span class="track"><i style="width:10%"></i></span></div>
   </div>
 </div></section>
 
@@ -225,23 +230,23 @@ footer a{color:var(--sepia)}
   </div>
   <div class="rows">
     <div class="row head"><span>Category</span><span>Now</span><span>Plan</span><span>Change</span><span>What changes</span></div>
-    <div class="row cut"><span class="nm">Groceries &amp; convenience</span><span class="now num">¥95,040</span><span class="tgt num">¥90,000</span><span class="chg num">−¥5,040</span><span class="lever">Maruetsu stays. Convenience stores, about ¥9,700 a month over 48 visits, become one weekly shop.</span></div>
-    <div class="row cut"><span class="nm">Fashion</span><span class="now num">¥48,777</span><span class="tgt num">¥25,000</span><span class="chg num">−¥23,777</span><span class="lever">Zara ¥19,900, SHEIN ¥13,300, Fashion Nova ¥4,100. This moves onto a personal allowance.</span></div>
-    <div class="row cut"><span class="nm">Amazon</span><span class="now num">¥44,321</span><span class="tgt num">¥25,000</span><span class="chg num">−¥19,321</span><span class="lever">38 Marketplace orders in four months. One order a week, and the cart waits 72 hours.</span></div>
-    <div class="row cut"><span class="nm">Beauty clinic &amp; salon</span><span class="now num">¥38,225</span><span class="tgt num">¥30,000</span><span class="chg num">−¥8,225</span><span class="lever">Select Clinic Ginza ¥21,200 and ekolu ¥17,100. Space the visits to every six or eight weeks.</span></div>
-    <div class="row cut"><span class="nm">Drugstore &amp; supplements</span><span class="now num">¥28,179</span><span class="tgt num">¥18,000</span><span class="chg num">−¥10,179</span><span class="lever">iHerb, ¥12,000 a month, becomes one order a quarter. Matsukiyo covers household basics.</span></div>
-    <div class="row cut"><span class="nm">Apps &amp; subscriptions</span><span class="now num">¥26,596</span><span class="tgt num">¥10,000</span><span class="chg num">−¥16,596</span><span class="lever">Apple ¥14,000 across 24 charges, and LAST PAGE ¥3,900 across 18. Turn on purchase approval.</span></div>
-    <div class="row cut"><span class="nm">Transport</span><span class="now num">¥26,038</span><span class="tgt num">¥22,000</span><span class="chg num">−¥4,038</span><span class="lever">DiDi is about ¥7,800. A taxi after 22:00, or with luggage.</span></div>
-    <div class="row cut"><span class="nm">Utilities &amp; telecom</span><span class="now num">¥20,639</span><span class="tgt num">¥19,000</span><span class="chg num">−¥1,639</span><span class="lever">BIGLOBE at ¥1,900. Cancel it if it is an old internet account.</span></div>
-    <div class="row cut"><span class="nm">Department stores</span><span class="now num">¥20,484</span><span class="tgt num">¥8,000</span><span class="chg num">−¥12,484</span><span class="lever">Daimaru ¥7,800 and Takashimaya ¥6,300. Gifts that were planned, and little else.</span></div>
-    <div class="row cut"><span class="nm">Travel</span><span class="now num">¥16,852</span><span class="tgt num">¥10,000</span><span class="chg num">−¥6,852</span><span class="lever">Weekends from this line. A longer trip comes from the bonus travel pot.</span></div>
-    <div class="row cut"><span class="nm">Social ads</span><span class="now num">¥15,760</span><span class="tgt num">¥0</span><span class="chg num">−¥15,760</span><span class="lever">Meta ads ¥15,100, plus Buzzoid. Business spend belongs on a business card.</span></div>
-    <div class="row cut"><span class="nm">Home &amp; electronics</span><span class="now num">¥13,514</span><span class="tgt num">¥8,000</span><span class="chg num">−¥5,514</span><span class="lever">IKEA ¥28,900 and the hanko at ¥16,300 were one-offs. The cap is ¥8,000.</span></div>
+    <div class="row cut"><span class="nm">Groceries &amp; convenience</span><span class="now num">¥96,126</span><span class="tgt num">¥90,000</span><span class="chg num">−¥6,126</span><span class="lever">Maruetsu stays. Convenience stores, about ¥10,800 a month and 12 visits, become one weekly shop.</span></div>
+    <div class="row cut"><span class="nm">Fashion</span><span class="now num">¥50,403</span><span class="tgt num">¥25,000</span><span class="chg num">−¥25,403</span><span class="lever">Zara, SHEIN, Fashion Nova and one Fanatics order. This moves onto a personal allowance.</span></div>
+    <div class="row cut"><span class="nm">Amazon</span><span class="now num">¥45,158</span><span class="tgt num">¥25,000</span><span class="chg num">−¥20,158</span><span class="lever">97 Marketplace orders in ten months. One order a week, and the cart waits 72 hours.</span></div>
+    <div class="row keep"><span class="nm">Beauty clinic &amp; salon</span><span class="now num">¥26,950</span><span class="tgt num">¥26,950</span><span class="chg num">—</span><span class="lever">Select Clinic Ginza and ekolu. Already under the ¥30,000 cap, so nothing is cut here.</span></div>
+    <div class="row cut"><span class="nm">Drugstore &amp; supplements</span><span class="now num">¥30,216</span><span class="tgt num">¥18,000</span><span class="chg num">−¥12,216</span><span class="lever">Matsukiyo and iHerb. One iHerb order a quarter makes the cap easy.</span></div>
+    <div class="row cut"><span class="nm">Apps &amp; subscriptions</span><span class="now num">¥24,310</span><span class="tgt num">¥10,000</span><span class="chg num">−¥14,310</span><span class="lever">Apple about ¥10,700 across 48 charges, and LAST PAGE about ¥4,800 across 52. Turn on purchase approval.</span></div>
+    <div class="row cut"><span class="nm">Transport</span><span class="now num">¥25,405</span><span class="tgt num">¥22,000</span><span class="chg num">−¥3,405</span><span class="lever">DiDi is about ¥5,000. A taxi after 22:00, or with luggage.</span></div>
+    <div class="row cut"><span class="nm">Utilities &amp; telecom</span><span class="now num">¥22,715</span><span class="tgt num">¥19,000</span><span class="chg num">−¥3,715</span><span class="lever">BIGLOBE is still on the bill. Cancel it if it is an old internet account.</span></div>
+    <div class="row cut"><span class="nm">Department stores</span><span class="now num">¥14,384</span><span class="tgt num">¥8,000</span><span class="chg num">−¥6,384</span><span class="lever">LaLaport, Daimaru and Takashimaya. Gifts that were planned, and little else.</span></div>
+    <div class="row cut"><span class="nm">Travel</span><span class="now num">¥12,654</span><span class="tgt num">¥10,000</span><span class="chg num">−¥2,654</span><span class="lever">Weekends from this line. A longer trip comes from the bonus travel pot.</span></div>
+    <div class="row cut"><span class="nm">Social ads</span><span class="now num">¥16,855</span><span class="tgt num">¥0</span><span class="chg num">−¥16,855</span><span class="lever">Meta ads, plus Buzzoid. Business spend belongs on a business card.</span></div>
+    <div class="row cut"><span class="nm">Home &amp; electronics</span><span class="now num">¥24,628</span><span class="tgt num">¥8,000</span><span class="chg num">−¥16,628</span><span class="lever">Three IKEA orders, ¥144,182, and a Google Store purchase of ¥71,175. The cap is ¥8,000.</span></div>
     <div class="row keep"><span class="nm">Annual fees</span><span class="now num">¥11,253</span><span class="tgt num">¥11,253</span><span class="chg num">—</span><span class="lever">Amex and freee, spread across the year. Look at freee again after the March 2027 return.</span></div>
-    <div class="row keep"><span class="nm">Medical &amp; dental</span><span class="now num">¥3,025</span><span class="tgt num">¥3,025</span><span class="chg num">—</span><span class="lever">Protected.</span></div>
-    <div class="row keep"><span class="nm">Dining, gifts, admin</span><span class="now num">¥3,561</span><span class="tgt num">¥3,561</span><span class="chg num">—</span><span class="lever">Already small.</span></div>
+    <div class="row keep"><span class="nm">Medical &amp; dental</span><span class="now num">¥17,190</span><span class="tgt num">¥17,190</span><span class="chg num">—</span><span class="lever">Protected. Dental is the recurring part. A vet visit at Tsukishima is in the average and is not cut.</span></div>
+    <div class="row keep"><span class="nm">Dining, gifts, admin</span><span class="now num">¥22,295</span><span class="tgt num">¥22,295</span><span class="chg num">—</span><span class="lever">Includes one-offs in the average: the Tsukiji dinner ¥49,110, Avex tickets ¥46,640 and MyHeritage ¥30,856. Not a monthly habit.</span></div>
     <div class="row add"><span class="nm">Buffer</span><span class="now num">¥0</span><span class="tgt num">¥10,000</span><span class="chg num">+¥10,000</span><span class="lever">Set aside, so an unplanned charge does not break the month.</span></div>
-    <div class="row total"><span class="nm">Total</span><span class="now num">¥412,264</span><span class="tgt num">¥292,839</span><span class="chg num">−¥119,425</span><span class="lever"></span></div>
+    <div class="row total"><span class="nm">Total</span><span class="now num">¥440,542</span><span class="tgt num">¥322,688</span><span class="chg num">−¥117,854</span><span class="lever"></span></div>
   </div>
 </div></section>
 
@@ -253,9 +258,9 @@ footer a{color:var(--sepia)}
   <div class="rules">
     <div class="rule"><div class="n">01</div><div><h3>A transfer on the 25th.</h3><p>Isadora receives ¥55,000 in her own account. Keigo receives ¥18,000. Fashion, beauty, apps and department stores leave the family card.</p></div></div>
     <div class="rule"><div class="n">02</div><div><h3>The family card has a short list.</h3><p>Groceries, the drugstore, and transport. Household spending stays in one place, where both of you can see it.</p></div></div>
-    <div class="rule"><div class="n">03</div><div><h3>Approve the app purchases.</h3><p>Apple Family Sharing, with Ask to Buy. Then one sitting in Settings, Subscriptions. That is the ¥14,000 at Apple and the ¥3,900 at LAST PAGE.</p></div></div>
+    <div class="rule"><div class="n">03</div><div><h3>Approve the app purchases.</h3><p>Apple Family Sharing, with Ask to Buy. Then one sitting in Settings, Subscriptions. That is about ¥10,700 at Apple and ¥4,800 at LAST PAGE.</p></div></div>
     <div class="rule"><div class="n">04</div><div><h3>Ads go on a business card.</h3><p>Meta and the follower services, the way FUSION AI already sits outside this household.</p></div></div>
-    <div class="rule"><div class="n">05</div><div><h3>Amazon, once a week.</h3><p>Sunday checkout. Anything added in the meantime waits 72 hours. Thirty-eight orders in four months becomes about seventeen.</p></div></div>
+    <div class="rule"><div class="n">05</div><div><h3>Amazon, once a week.</h3><p>Sunday checkout. Anything added in the meantime waits 72 hours. Ninety-seven orders in ten months comes down by about half.</p></div></div>
     <div class="rule"><div class="n">06</div><div><h3>Ten minutes on Sunday.</h3><p>Open the Amex app. If the 15th has already passed ¥150,000, the rest of the month slows down.</p></div></div>
     <div class="rule"><div class="n">07</div><div><h3>Tax stays off this card.</h3><p>Income tax has its own line. Mixing it in is what made the old number look like ¥750,000.</p></div></div>
   </div>
@@ -264,23 +269,23 @@ footer a{color:var(--sepia)}
 <section><div class="wrap">
   <div class="sec-head">
     <div class="idx">05 — Allowances</div>
-    <div><h2>Two amounts, freely spent.</h2><p>Personal spending is fashion, beauty, apps, ads and department stores. The two allowances add up to ¥73,000, which is exactly those lines in the budget.</p></div>
+    <div><h2>Two amounts, freely spent.</h2><p>Personal spending is fashion, beauty, apps, ads and department stores. The transfers stay at ¥55,000 and ¥18,000. Beauty came in under ¥30,000, so the matching category targets now add to ¥69,950.</p></div>
   </div>
   <div class="allows">
     <div class="allow">
       <div class="who">Isadora</div>
-      <div class="fig num"><s>¥121,168</s>¥55,000</div>
+      <div class="fig num"><s>¥109,262</s>¥55,000</div>
       <p>Fashion, beauty, apps, ads, department stores. Spent however she likes. Only the total is fixed.</p>
     </div>
     <div class="allow">
       <div class="who">Keigo</div>
-      <div class="fig num"><s>¥28,676</s>¥18,000</div>
+      <div class="fig num"><s>¥23,639</s>¥18,000</div>
       <p>Fashion, apps, department stores. The same rule: the total is fixed, the choices inside it are not.</p>
     </div>
   </div>
-  <div class="splitbar" aria-hidden="true"><div class="k">Keigo 37%</div><div class="i">Isadora 63%</div></div>
-  <div class="split-legend"><span>Keigo’s card · ¥153,632</span><span>Isadora’s family card · ¥258,636</span></div>
-  <p class="agree">Sixty-three percent of the card is already on Isadora’s family card. The allowance is the agreement: she does not have to ask, and the household card stops carrying those shops.</p>
+  <div class="splitbar" aria-hidden="true"><div class="k" style="width:41%">Keigo 41%</div><div class="i" style="width:59%">Isadora 59%</div></div>
+  <div class="split-legend"><span>Keigo’s card · ¥180,753</span><span>Isadora’s family card · ¥259,787</span></div>
+  <p class="agree">59 percent of the card is on Isadora’s family card. The allowance is the agreement: she does not have to ask, and the household card stops carrying those shops.</p>
 </div></section>
 
 <section><div class="wrap">
@@ -290,13 +295,13 @@ footer a{color:var(--sepia)}
   </div>
   <div class="limits">
     <div><h3>2024 agrees.</h3><p>The full 2024 file, 1,020 charges, averaged ¥426,000 a month, or ¥335,000 without travel. A month above ¥400,000 is the pattern, not a one-off.</p></div>
-    <div><h3>It ends on 19 May.</h3><p>The first nineteen days of May were running near ¥388,000 a month. June through September are not in the export yet.</p></div>
-    <div><h3>One card only.</h3><p>Rakuten, Visa Saison, PayPal and cash sit outside this file. Annual fees are Amex ¥82,500 and freee ¥52,536, divided by twelve.</p></div>
+    <div><h3>November is not in yet.</h3><p>The export runs through 27 November. Those days are left out of the average, because the month is unfinished and some charges have not posted.</p></div>
+    <div><h3>One card only.</h3><p>Rakuten, Visa Saison and cash sit outside this file. PayPal charges that ran on the Amex are included. Annual fees are Amex ¥82,500 and freee ¥52,536, divided by twelve.</p></div>
   </div>
 </div></section>
 
 <footer><div class="wrap">
-  Source: Amex Marriott Bonvoy, 1 January–19 May 2026, averages from the four full months. Excluded: income tax ¥1,676,933, FUSION AI ¥498,000, furusato nozei ¥23,000, and card payments.<br>
+  Source: Amex Marriott Bonvoy, 1 January–27 November 2026. Averages use the ten full months, January to October. Excluded: income tax ¥1,676,933 and ¥536,146, FUSION AI ¥498,000, furusato nozei ¥23,000, and card payments.<br>
   <a href="index.html">Back to the portal</a>
 </div></footer>
 </body>
