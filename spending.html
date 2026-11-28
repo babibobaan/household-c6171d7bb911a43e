@@ -193,6 +193,9 @@ footer .mark{color:var(--st-ink)}
   .merch{grid-template-columns:minmax(0,1fr) 68px 30px 64px;gap:8px;font-size:12px}
   .merchant-list li{grid-template-columns:24px minmax(0,1fr) auto}
   .disc-row .seg{grid-column:1/-1;justify-self:start}
+  .months,.month-labels{gap:6px}
+  .months .col .v{font-size:10px}
+  .month-labels span{letter-spacing:.02em;font-size:10px}
 }
 @media print{nav{display:none} section{padding:40px 0;break-inside:avoid} .hero{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
@@ -207,7 +210,7 @@ footer .mark{color:var(--st-ink)}
   <div class="wrap">
     <div class="hero-copy">
       <div>
-        <div class="eyebrow">Household review · Keigo &amp; Isadora · Jan–Apr 2026</div>
+        <div class="eyebrow">Household review · Keigo &amp; Isadora · Jan–Oct 2026</div>
         <h1>Our monthly<br><em>spending,</em> together.</h1>
         <p class="lede">What we spend on the Amex each month, where it goes, and what we want to change. Food stays. Everything else is open for discussion.</p>
       </div>
@@ -227,7 +230,7 @@ footer .mark{color:var(--st-ink)}
 </div></section>
 
 <section id="where"><div class="wrap">
-  <div class="sec-head"><div class="idx">02 — Where it goes</div><div><h2>Where our money goes</h2><p>Average per month, January to April. Tap any line to see the shops behind it. The red tick marks the plan.</p></div></div>
+  <div class="sec-head"><div class="idx">02 — Where it goes</div><div><h2>Where our money goes</h2><p>Average per month, January to October. Tap any line to see the shops behind it. The red tick marks the plan.</p></div></div>
   <div class="grid-2">
     <div class="donut-box">
       <svg id="donut" viewBox="0 0 240 240" width="100%" style="max-width:320px;display:block;margin:0 auto"></svg>
@@ -256,7 +259,7 @@ footer .mark{color:var(--st-ink)}
       <div class="eyebrow">Monthly total vs ¥300,000</div>
       <div class="months" id="months"></div>
       <div class="month-labels" id="month-labels"></div>
-      <div class="caption">Yen per month, card living spend only. April was already close to the target.</div>
+      <div class="caption">Yen per month, January to October. Living spend only. June was the closest month, at ¥312,718.</div>
     </div>
   </div>
 </div></section>
@@ -301,8 +304,8 @@ footer .mark{color:var(--st-ink)}
 </div></section>
 
 <footer><div class="wrap">
-  <div><div class="mark" style="margin-bottom:14px">Sénse<small>TOKYO</small></div>Prepared for Keigo &amp; Isadora · September 2026</div>
-  <div>Source: Amex Marriott Bonvoy statement export, <span id="f-txns"></span> living transactions, 1 Jan – 30 Apr 2026, averaged per month. Excluded: income tax (¥1,676,933), FUSION AI business spend (¥498,000), furusato nozei (¥23,000) and card repayments. Annual fees (Amex ¥82,500, freee ¥52,536) are spread over 12 months. Rakuten, Visa Saison and PayPal are not included.</div>
+  <div><div class="mark" style="margin-bottom:14px">Sénse<small>TOKYO</small></div>Prepared for Keigo &amp; Isadora · November 2026</div>
+  <div>Source: Amex Marriott Bonvoy statement export, <span id="f-txns"></span> living transactions, 1 Jan – 31 Oct 2026, averaged per month. November 1–27 is in the export and left out of the average. Excluded: income tax (¥1,676,933 in February and ¥536,146 in August), FUSION AI (¥498,000), furusato nozei (¥23,000) and card repayments. Annual fees (Amex ¥82,500, freee ¥52,536) are spread over 12 months. Rakuten and Visa Saison are not in this file. The average includes one-offs: IKEA, a Google Store purchase, Avex tickets, MyHeritage, the Tsukiji dinner and the vet.</div>
 </div></footer>
 
 <script>
@@ -311,39 +314,69 @@ const D = {
   {
    "cat": "Supermarkets",
    "group": "Food",
-   "avg": 85377,
+   "avg": 85369,
    "months": [
     88361,
     92553,
     77134,
-    83459
+    83459,
+    98121,
+    81154,
+    85720,
+    84634,
+    88273,
+    74280
    ],
-   "n": 70,
-   "keigo": 7520,
-   "isadora": 77856,
+   "n": 185,
+   "keigo": 10130,
+   "isadora": 75239,
    "merchants": [
     {
      "name": "Maruetsu Tsukuda",
-     "avg": 77070,
-     "n": 54,
+     "avg": 71697,
+     "n": 122,
      "who": "Isadora"
     },
     {
      "name": "Linkos River City",
-     "avg": 6587,
-     "n": 13,
+     "avg": 9896,
+     "n": 46,
      "who": "Isadora"
     },
     {
+     "name": "Sotetsu Rosen",
+     "avg": 961,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
      "name": "MaxValu",
-     "avg": 890,
+     "avg": 547,
+     "n": 2,
+     "who": "Keigo"
+    },
+    {
+     "name": "Tokyu Store",
+     "avg": 375,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "御徒町吉池本店ビル ?東京都 台東区",
+     "avg": 360,
      "n": 1,
      "who": "Keigo"
     },
     {
      "name": "The City Bakery",
-     "avg": 830,
+     "avg": 332,
      "n": 2,
+     "who": "Keigo"
+    },
+    {
+     "name": "Tokyo Melonpan",
+     "avg": 230,
+     "n": 3,
      "who": "Keigo"
     }
    ]
@@ -351,97 +384,161 @@ const D = {
   {
    "cat": "Fashion",
    "group": "Personal",
-   "avg": 48777,
+   "avg": 50403,
    "months": [
     36004,
     68194,
     82417,
-    8494
+    8494,
+    69130,
+    26480,
+    75292,
+    93694,
+    23074,
+    21251
    ],
-   "n": 22,
-   "keigo": 4168,
-   "isadora": 44610,
+   "n": 64,
+   "keigo": 6796,
+   "isadora": 43607,
    "merchants": [
     {
      "name": "Zara (ITX Japan)",
-     "avg": 19885,
-     "n": 9,
+     "avg": 20427,
+     "n": 27,
      "who": "Isadora"
     },
     {
      "name": "SHEIN",
-     "avg": 13326,
-     "n": 7,
+     "avg": 10549,
+     "n": 14,
      "who": "Isadora"
     },
     {
      "name": "Fashion Nova",
-     "avg": 4125,
-     "n": 1,
+     "avg": 5057,
+     "n": 3,
      "who": "Isadora"
     },
     {
-     "name": "Intimissimi",
-     "avg": 3752,
-     "n": 1,
-     "who": "Isadora"
-    },
-    {
-     "name": "XGALX",
-     "avg": 3725,
+     "name": "Fanatics",
+     "avg": 2533,
      "n": 1,
      "who": "Keigo"
     },
     {
      "name": "Taztycandy",
-     "avg": 1904,
+     "avg": 1989,
+     "n": 4,
+     "who": "Isadora"
+    },
+    {
+     "name": "Intimissimi",
+     "avg": 1501,
      "n": 1,
      "who": "Isadora"
     },
     {
-     "name": "GU",
-     "avg": 1618,
-     "n": 1,
-     "who": "Isadora"
-    },
-    {
-     "name": "Uniqlo",
-     "avg": 442,
+     "name": "XGALX",
+     "avg": 1490,
      "n": 1,
      "who": "Keigo"
+    },
+    {
+     "name": "Prada",
+     "avg": 1430,
+     "n": 1,
+     "who": "Isadora"
     }
    ]
   },
   {
    "cat": "Amazon",
    "group": "Household",
-   "avg": 44321,
+   "avg": 45158,
    "months": [
     50917,
     33431,
     55400,
-    37535
+    37535,
+    33759,
+    47970,
+    51931,
+    52504,
+    39937,
+    48199
    ],
-   "n": 66,
-   "keigo": 44321,
+   "n": 164,
+   "keigo": 45158,
    "isadora": 0,
    "merchants": [
     {
      "name": "Amazon Marketplace",
-     "avg": 31814,
-     "n": 38,
+     "avg": 30606,
+     "n": 97,
      "who": "Keigo"
     },
     {
      "name": "Amazon.co.jp",
-     "avg": 10240,
-     "n": 20,
+     "avg": 13155,
+     "n": 54,
      "who": "Keigo"
     },
     {
      "name": "Amazon Services",
-     "avg": 2267,
-     "n": 8,
+     "avg": 1397,
+     "n": 13,
+     "who": "Keigo"
+    }
+   ]
+  },
+  {
+   "cat": "Drugstore & supplements",
+   "group": "Household",
+   "avg": 30216,
+   "months": [
+    23232,
+    14410,
+    46398,
+    28676,
+    39715,
+    31445,
+    35667,
+    25440,
+    34045,
+    23132
+   ],
+   "n": 82,
+   "keigo": 2412,
+   "isadora": 27804,
+   "merchants": [
+    {
+     "name": "Matsukiyo LAB",
+     "avg": 17406,
+     "n": 64,
+     "who": "Isadora"
+    },
+    {
+     "name": "iHerb",
+     "avg": 11852,
+     "n": 15,
+     "who": "Isadora"
+    },
+    {
+     "name": "Orveon",
+     "avg": 752,
+     "n": 1,
+     "who": "Isadora"
+    },
+    {
+     "name": "Create SD",
+     "avg": 105,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "トモズ日本橋三丁目店",
+     "avg": 101,
+     "n": 1,
      "who": "Keigo"
     }
    ]
@@ -449,396 +546,102 @@ const D = {
   {
    "cat": "Beauty clinic & salon",
    "group": "Personal",
-   "avg": 38225,
+   "avg": 26950,
    "months": [
     31900,
     29700,
     52800,
-    38500
+    38500,
+    0,
+    23100,
+    0,
+    93500,
+    0,
+    0
    ],
-   "n": 5,
+   "n": 8,
    "keigo": 0,
-   "isadora": 38225,
+   "isadora": 26950,
    "merchants": [
     {
      "name": "Select Clinic Ginza",
-     "avg": 21175,
-     "n": 2,
+     "avg": 14080,
+     "n": 3,
      "who": "Isadora"
     },
     {
      "name": "ekolu (salon)",
-     "avg": 17050,
-     "n": 3,
-     "who": "Isadora"
-    }
-   ]
-  },
-  {
-   "cat": "Drugstore & supplements",
-   "group": "Household",
-   "avg": 28179,
-   "months": [
-    23232,
-    14410,
-    46398,
-    28676
-   ],
-   "n": 31,
-   "keigo": 2774,
-   "isadora": 25406,
-   "merchants": [
-    {
-     "name": "Matsukiyo LAB",
-     "avg": 16142,
-     "n": 26,
-     "who": "Isadora"
-    },
-    {
-     "name": "iHerb",
-     "avg": 12037,
+     "avg": 12870,
      "n": 5,
      "who": "Isadora"
     }
    ]
   },
   {
-   "cat": "Apps & subscriptions",
-   "group": "Personal",
-   "avg": 26596,
-   "months": [
-    21666,
-    15930,
-    41718,
-    27072
-   ],
-   "n": 60,
-   "keigo": 5552,
-   "isadora": 21045,
-   "merchants": [
-    {
-     "name": "Apple (App Store)",
-     "avg": 13974,
-     "n": 24,
-     "who": "Isadora"
-    },
-    {
-     "name": "LAST PAGE (in-app)",
-     "avg": 3857,
-     "n": 18,
-     "who": "Isadora"
-    },
-    {
-     "name": "Netflix",
-     "avg": 2290,
-     "n": 4,
-     "who": "Keigo"
-    },
-    {
-     "name": "Cursor",
-     "avg": 1642,
-     "n": 2,
-     "who": "Keigo"
-    },
-    {
-     "name": "Canva",
-     "avg": 1180,
-     "n": 4,
-     "who": "Isadora"
-    },
-    {
-     "name": "Disney+",
-     "avg": 1140,
-     "n": 4,
-     "who": "Isadora"
-    },
-    {
-     "name": "ChatGPT",
-     "avg": 894,
-     "n": 1,
-     "who": "Isadora"
-    },
-    {
-     "name": "Aqua Voice",
-     "avg": 826,
-     "n": 2,
-     "who": "Keigo"
-    }
-   ]
-  },
-  {
    "cat": "Transport (daily)",
    "group": "Getting around",
-   "avg": 26038,
+   "avg": 25405,
    "months": [
     19300,
     27900,
     33150,
-    23800
+    23800,
+    19880,
+    17650,
+    30806,
+    29190,
+    11560,
+    40810
    ],
-   "n": 42,
-   "keigo": 13022,
-   "isadora": 13015,
+   "n": 95,
+   "keigo": 15036,
+   "isadora": 10369,
    "merchants": [
     {
      "name": "PASMO top-up",
-     "avg": 10000,
-     "n": 13,
+     "avg": 11000,
+     "n": 39,
      "who": "Keigo"
     },
     {
      "name": "DiDi taxi",
-     "avg": 7815,
-     "n": 11,
+     "avg": 5009,
+     "n": 18,
      "who": "Isadora"
     },
     {
      "name": "Mitsui carshare",
-     "avg": 2352,
-     "n": 3,
+     "avg": 2300,
+     "n": 9,
+     "who": "Keigo"
+    },
+    {
+     "name": "Uber",
+     "avg": 1667,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "Uber Eats",
+     "avg": 1294,
+     "n": 2,
      "who": "Keigo"
     },
     {
      "name": "Highway tolls",
-     "avg": 1620,
-     "n": 6,
+     "avg": 816,
+     "n": 9,
      "who": "Keigo"
+    },
+    {
+     "name": "アイティータクシー",
+     "avg": 430,
+     "n": 1,
+     "who": "Isadora"
     },
     {
      "name": "チェッカータクシー",
-     "avg": 775,
-     "n": 1,
-     "who": "Isadora"
-    },
-    {
-     "name": "日本交通 千住第二",
-     "avg": 750,
-     "n": 1,
-     "who": "Isadora"
-    },
-    {
-     "name": "グリーンキャブ",
-     "avg": 725,
-     "n": 1,
-     "who": "Isadora"
-    },
-    {
-     "name": "日本交通 千住第三",
-     "avg": 475,
-     "n": 1,
-     "who": "Isadora"
-    }
-   ]
-  },
-  {
-   "cat": "Utilities & telecom",
-   "group": "Household",
-   "avg": 20639,
-   "months": [
-    22484,
-    19690,
-    21411,
-    18971
-   ],
-   "n": 18,
-   "keigo": 17358,
-   "isadora": 3282,
-   "merchants": [
-    {
-     "name": "Tokyo Gas",
-     "avg": 8700,
-     "n": 3,
-     "who": "Keigo"
-    },
-    {
-     "name": "SoftBank",
-     "avg": 3282,
-     "n": 4,
-     "who": "Isadora"
-    },
-    {
-     "name": "Tokyo Gas (services)",
-     "avg": 2928,
-     "n": 1,
-     "who": "Keigo"
-    },
-    {
-     "name": "Tokyo Water",
-     "avg": 1945,
-     "n": 2,
-     "who": "Keigo"
-    },
-    {
-     "name": "BIGLOBE",
-     "avg": 1922,
-     "n": 4,
-     "who": "Keigo"
-    },
-    {
-     "name": "LINE Mobile",
-     "avg": 1863,
-     "n": 4,
-     "who": "Keigo"
-    }
-   ]
-  },
-  {
-   "cat": "Department stores & malls",
-   "group": "Personal",
-   "avg": 20484,
-   "months": [
-    39562,
-    27672,
-    3570,
-    11131
-   ],
-   "n": 12,
-   "keigo": 18956,
-   "isadora": 1528,
-   "merchants": [
-    {
-     "name": "Daimaru Tokyo",
-     "avg": 7788,
-     "n": 2,
-     "who": "Keigo"
-    },
-    {
-     "name": "Takashimaya",
-     "avg": 6688,
-     "n": 2,
-     "who": "Keigo"
-    },
-    {
-     "name": "Matsuya Ginza",
-     "avg": 1925,
-     "n": 1,
-     "who": "Keigo"
-    },
-    {
-     "name": "Shibuya Stream",
-     "avg": 1100,
-     "n": 1,
-     "who": "Keigo"
-    },
-    {
-     "name": "Shin-Marunouchi",
-     "avg": 935,
-     "n": 1,
-     "who": "Isadora"
-    },
-    {
-     "name": "LaLaport Toyosu",
-     "avg": 618,
-     "n": 1,
-     "who": "Keigo"
-    },
-    {
-     "name": "Harumi Triton",
-     "avg": 593,
-     "n": 1,
-     "who": "Isadora"
-    },
-    {
-     "name": "Shibuya Sakura Stage",
-     "avg": 385,
-     "n": 1,
-     "who": "Keigo"
-    }
-   ]
-  },
-  {
-   "cat": "Travel",
-   "group": "Getting around",
-   "avg": 16852,
-   "months": [
-    12750,
-    5653,
-    31052,
-    17955
-   ],
-   "n": 27,
-   "keigo": 13957,
-   "isadora": 2896,
-   "merchants": [
-    {
-     "name": "Narita Airport",
-     "avg": 3362,
-     "n": 2,
-     "who": "Keigo"
-    },
-    {
-     "name": "Airalo eSIM",
-     "avg": 2896,
-     "n": 6,
-     "who": "Isadora"
-    },
-    {
-     "name": "Macau duty free",
-     "avg": 2310,
-     "n": 1,
-     "who": "Keigo"
-    },
-    {
-     "name": "Booking.com",
-     "avg": 2250,
-     "n": 2,
-     "who": "Keigo"
-    },
-    {
-     "name": "Tsunami1F 神奈川県 横須賀市",
-     "avg": 1008,
-     "n": 1,
-     "who": "Keigo"
-    },
-    {
-     "name": "マツダスタジアムグッズショップ 広島県",
-     "avg": 950,
-     "n": 1,
-     "who": "Keigo"
-    },
-    {
-     "name": "Zhonghao Duty Free Produc",
-     "avg": 871,
-     "n": 1,
-     "who": "Keigo"
-    },
-    {
-     "name": "カープオンラインチケット 広島県 広島",
-     "avg": 475,
-     "n": 1,
-     "who": "Keigo"
-    }
-   ]
-  },
-  {
-   "cat": "Social media ads & followers",
-   "group": "Personal",
-   "avg": 15760,
-   "months": [
-    22979,
-    22849,
-    14545,
-    2666
-   ],
-   "n": 13,
-   "keigo": 0,
-   "isadora": 15760,
-   "merchants": [
-    {
-     "name": "Meta ads",
-     "avg": 15066,
-     "n": 10,
-     "who": "Isadora"
-    },
-    {
-     "name": "Buzzoid (followers)",
-     "avg": 556,
-     "n": 2,
-     "who": "Isadora"
-    },
-    {
-     "name": "Socialwick (followers)",
-     "avg": 138,
+     "avg": 310,
      "n": 1,
      "who": "Isadora"
     }
@@ -847,38 +650,410 @@ const D = {
   {
    "cat": "Home & electronics",
    "group": "Household",
-   "avg": 13514,
+   "avg": 24628,
    "months": [
     31368,
     13910,
     8778,
+    0,
+    71175,
+    2239,
+    115294,
+    3519,
+    0,
     0
    ],
-   "n": 5,
-   "keigo": 6292,
-   "isadora": 7222,
+   "n": 12,
+   "keigo": 10210,
+   "isadora": 14418,
    "merchants": [
     {
      "name": "IKEA",
-     "avg": 7222,
-     "n": 1,
+     "avg": 14418,
+     "n": 3,
      "who": "Isadora"
     },
     {
+     "name": "Google Store",
+     "avg": 7118,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
      "name": "Hanko (seal)",
-     "avg": 4070,
+     "avg": 1628,
      "n": 2,
      "who": "Keigo"
     },
     {
      "name": "LABI Yaesu",
-     "avg": 2194,
+     "avg": 878,
      "n": 1,
      "who": "Keigo"
     },
     {
-     "name": "Franklin Planner",
-     "avg": 28,
+     "name": "ハンズ 銀座店 ?東京都 中央区",
+     "avg": 352,
+     "n": 3,
+     "who": "Keigo"
+    },
+    {
+     "name": "Lifestyle Cleaner",
+     "avg": 224,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "フランクリン・プランナー八重洲本店 東",
+     "avg": 11,
+     "n": 1,
+     "who": "Keigo"
+    }
+   ]
+  },
+  {
+   "cat": "Apps & subscriptions",
+   "group": "Personal",
+   "avg": 24310,
+   "months": [
+    21666,
+    15930,
+    41718,
+    27072,
+    23892,
+    22506,
+    31188,
+    19330,
+    22375,
+    17422
+   ],
+   "n": 144,
+   "keigo": 5960,
+   "isadora": 18350,
+   "merchants": [
+    {
+     "name": "Apple (App Store)",
+     "avg": 10737,
+     "n": 48,
+     "who": "Isadora"
+    },
+    {
+     "name": "LAST PAGE (in-app)",
+     "avg": 4767,
+     "n": 52,
+     "who": "Isadora"
+    },
+    {
+     "name": "Cursor",
+     "avg": 2626,
+     "n": 8,
+     "who": "Keigo"
+    },
+    {
+     "name": "Netflix",
+     "avg": 2290,
+     "n": 10,
+     "who": "Keigo"
+    },
+    {
+     "name": "Canva",
+     "avg": 1282,
+     "n": 10,
+     "who": "Isadora"
+    },
+    {
+     "name": "Disney+",
+     "avg": 1206,
+     "n": 10,
+     "who": "Isadora"
+    },
+    {
+     "name": "Www.Dazn.Com",
+     "avg": 396,
+     "n": 2,
+     "who": "Keigo"
+    },
+    {
+     "name": "ChatGPT",
+     "avg": 358,
+     "n": 1,
+     "who": "Isadora"
+    }
+   ]
+  },
+  {
+   "cat": "Utilities & telecom",
+   "group": "Household",
+   "avg": 22715,
+   "months": [
+    22484,
+    19690,
+    21411,
+    18971,
+    22593,
+    20652,
+    24138,
+    25162,
+    23708,
+    28338
+   ],
+   "n": 43,
+   "keigo": 19429,
+   "isadora": 3286,
+   "merchants": [
+    {
+     "name": "Tokyo Gas",
+     "avg": 12989,
+     "n": 9,
+     "who": "Keigo"
+    },
+    {
+     "name": "SoftBank",
+     "avg": 3286,
+     "n": 10,
+     "who": "Isadora"
+    },
+    {
+     "name": "BIGLOBE",
+     "avg": 1965,
+     "n": 8,
+     "who": "Keigo"
+    },
+    {
+     "name": "LINE Mobile",
+     "avg": 1862,
+     "n": 10,
+     "who": "Keigo"
+    },
+    {
+     "name": "Tokyo Water",
+     "avg": 1441,
+     "n": 5,
+     "who": "Keigo"
+    },
+    {
+     "name": "Tokyo Gas (services)",
+     "avg": 1171,
+     "n": 1,
+     "who": "Keigo"
+    }
+   ]
+  },
+  {
+   "cat": "Medical & dental",
+   "group": "Health & admin",
+   "avg": 17190,
+   "months": [
+    12100,
+    0,
+    0,
+    0,
+    11000,
+    7440,
+    6490,
+    7700,
+    60500,
+    66671
+   ],
+   "n": 11,
+   "keigo": 5116,
+   "isadora": 12074,
+   "merchants": [
+    {
+     "name": "Hitomi Dental",
+     "avg": 11990,
+     "n": 7,
+     "who": "Isadora"
+    },
+    {
+     "name": "Tsukishima vet",
+     "avg": 5116,
+     "n": 3,
+     "who": "Keigo"
+    },
+    {
+     "name": "Iris pharmacy",
+     "avg": 84,
+     "n": 1,
+     "who": "Isadora"
+    }
+   ]
+  },
+  {
+   "cat": "Social media ads & followers",
+   "group": "Personal",
+   "avg": 16855,
+   "months": [
+    22979,
+    22849,
+    14545,
+    2666,
+    17960,
+    1433,
+    19357,
+    19601,
+    18311,
+    28853
+   ],
+   "n": 26,
+   "keigo": 0,
+   "isadora": 16855,
+   "merchants": [
+    {
+     "name": "Meta ads",
+     "avg": 16578,
+     "n": 23,
+     "who": "Isadora"
+    },
+    {
+     "name": "Buzzoid (followers)",
+     "avg": 222,
+     "n": 2,
+     "who": "Isadora"
+    },
+    {
+     "name": "Socialwick (followers)",
+     "avg": 55,
+     "n": 1,
+     "who": "Isadora"
+    }
+   ]
+  },
+  {
+   "cat": "Department stores & malls",
+   "group": "Personal",
+   "avg": 14384,
+   "months": [
+    39562,
+    27672,
+    3570,
+    11131,
+    26524,
+    10558,
+    5043,
+    8790,
+    8978,
+    2008
+   ],
+   "n": 34,
+   "keigo": 10883,
+   "isadora": 3500,
+   "merchants": [
+    {
+     "name": "LaLaport Toyosu",
+     "avg": 3434,
+     "n": 10,
+     "who": "Isadora"
+    },
+    {
+     "name": "Daimaru Tokyo",
+     "avg": 3115,
+     "n": 2,
+     "who": "Keigo"
+    },
+    {
+     "name": "Takashimaya",
+     "avg": 2675,
+     "n": 2,
+     "who": "Keigo"
+    },
+    {
+     "name": "Matsuya Ginza",
+     "avg": 1002,
+     "n": 2,
+     "who": "Keigo"
+    },
+    {
+     "name": "Shibuya Scramble Square",
+     "avg": 969,
+     "n": 3,
+     "who": "Keigo"
+    },
+    {
+     "name": "Isetan",
+     "avg": 484,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "渋谷ストリーム ?東京都 渋谷区",
+     "avg": 440,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "Hibiya Shante",
+     "avg": 415,
+     "n": 1,
+     "who": "Keigo"
+    }
+   ]
+  },
+  {
+   "cat": "Travel",
+   "group": "Getting around",
+   "avg": 12654,
+   "months": [
+    12750,
+    5653,
+    31052,
+    17955,
+    1900,
+    7252,
+    7300,
+    12446,
+    0,
+    30230
+   ],
+   "n": 41,
+   "keigo": 11199,
+   "isadora": 1454,
+   "merchants": [
+    {
+     "name": "Haneda Airport",
+     "avg": 2021,
+     "n": 5,
+     "who": "Keigo"
+    },
+    {
+     "name": "Narita Airport",
+     "avg": 1345,
+     "n": 2,
+     "who": "Keigo"
+    },
+    {
+     "name": "Santa Clara Marriott",
+     "avg": 1161,
+     "n": 2,
+     "who": "Keigo"
+    },
+    {
+     "name": "Airalo eSIM",
+     "avg": 1158,
+     "n": 6,
+     "who": "Isadora"
+    },
+    {
+     "name": "Macau duty free",
+     "avg": 924,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "Booking.com",
+     "avg": 900,
+     "n": 2,
+     "who": "Keigo"
+    },
+    {
+     "name": "Jr東日本クロスステーション専門店〔営",
+     "avg": 730,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "Ac Hotel By Marriott San Fra",
+     "avg": 542,
      "n": 1,
      "who": "Keigo"
     }
@@ -889,6 +1064,12 @@ const D = {
    "group": "Health & admin",
    "avg": 11253,
    "months": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -913,102 +1094,192 @@ const D = {
    ]
   },
   {
-   "cat": "Convenience stores",
-   "group": "Food",
-   "avg": 9664,
+   "cat": "Admin & one-offs",
+   "group": "Health & admin",
+   "avg": 11177,
    "months": [
-    8379,
-    6554,
-    1948,
-    21774
+    3350,
+    0,
+    0,
+    0,
+    5368,
+    5104,
+    8403,
+    0,
+    89043,
+    500
    ],
-   "n": 48,
-   "keigo": 5860,
-   "isadora": 3804,
+   "n": 12,
+   "keigo": 9925,
+   "isadora": 1252,
    "merchants": [
     {
-     "name": "Natural Lawson",
-     "avg": 5158,
-     "n": 19,
+     "name": "Avex live",
+     "avg": 4664,
+     "n": 2,
+     "who": "Keigo"
+    },
+    {
+     "name": "MyHeritage",
+     "avg": 3086,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "PayPal Alipay",
+     "avg": 1155,
+     "n": 1,
      "who": "Isadora"
     },
     {
-     "name": "Lawson",
-     "avg": 1972,
-     "n": 12,
-     "who": "Keigo"
-    },
-    {
-     "name": "FamilyMart",
-     "avg": 1684,
-     "n": 12,
-     "who": "Keigo"
-    },
-    {
-     "name": "7-Eleven",
-     "avg": 774,
-     "n": 4,
-     "who": "Keigo"
-    },
-    {
-     "name": "Ministop",
-     "avg": 76,
+     "name": "Real-estate exam",
+     "avg": 820,
      "n": 1,
      "who": "Keigo"
+    },
+    {
+     "name": "Maruzen",
+     "avg": 510,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "Tohoシネマズ〔ネット〕",
+     "avg": 400,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "江東運転免許試験場",
+     "avg": 335,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "クイックペイプラス",
+     "avg": 97,
+     "n": 2,
+     "who": "Isadora"
     }
    ]
   },
   {
-   "cat": "Medical & dental",
-   "group": "Health & admin",
-   "avg": 3025,
+   "cat": "Convenience stores",
+   "group": "Food",
+   "avg": 10757,
    "months": [
-    12100,
-    0,
-    0,
-    0
+    8379,
+    6554,
+    1948,
+    21774,
+    18965,
+    6267,
+    13918,
+    14193,
+    5195,
+    10375
    ],
-   "n": 1,
-   "keigo": 0,
-   "isadora": 3025,
+   "n": 122,
+   "keigo": 7847,
+   "isadora": 2910,
    "merchants": [
     {
-     "name": "Hitomi Dental",
-     "avg": 3025,
-     "n": 1,
+     "name": "Natural Lawson",
+     "avg": 4537,
+     "n": 46,
      "who": "Isadora"
+    },
+    {
+     "name": "7-Eleven",
+     "avg": 3510,
+     "n": 25,
+     "who": "Keigo"
+    },
+    {
+     "name": "FamilyMart",
+     "avg": 1552,
+     "n": 31,
+     "who": "Keigo"
+    },
+    {
+     "name": "Lawson",
+     "avg": 1127,
+     "n": 19,
+     "who": "Keigo"
+    },
+    {
+     "name": "Ministop",
+     "avg": 30,
+     "n": 1,
+     "who": "Keigo"
     }
    ]
   },
   {
    "cat": "Dining & cafe",
    "group": "Health & admin",
-   "avg": 1761,
+   "avg": 8707,
    "months": [
     5400,
     383,
     0,
-    1260
+    1260,
+    3780,
+    1038,
+    49110,
+    5640,
+    11215,
+    9246
    ],
-   "n": 4,
-   "keigo": 1761,
+   "n": 20,
+   "keigo": 8707,
    "isadora": 0,
    "merchants": [
     {
-     "name": "Domino's Pizza",
-     "avg": 1350,
+     "name": "Tsukiji BBQ Terrace",
+     "avg": 4911,
+     "n": 3,
+     "who": "Keigo"
+    },
+    {
+     "name": "Domino's",
+     "avg": 1179,
+     "n": 3,
+     "who": "Keigo"
+    },
+    {
+     "name": "Saizeriya",
+     "avg": 645,
      "n": 1,
      "who": "Keigo"
     },
     {
-     "name": "Soba Sora (Haneda)",
-     "avg": 315,
-     "n": 2,
+     "name": "Cafe 5",
+     "avg": 586,
+     "n": 1,
      "who": "Keigo"
     },
     {
-     "name": "Starbucks",
-     "avg": 96,
+     "name": "Olympus Caffe",
+     "avg": 338,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "スターバックス コーヒー ジャパン",
+     "avg": 318,
+     "n": 3,
+     "who": "Keigo"
+    },
+    {
+     "name": "Ginza Kikusui",
+     "avg": 180,
+     "n": 1,
+     "who": "Keigo"
+    },
+    {
+     "name": "Alchemist",
+     "avg": 140,
      "n": 1,
      "who": "Keigo"
     }
@@ -1017,42 +1288,38 @@ const D = {
   {
    "cat": "Gifts & postage",
    "group": "Health & admin",
-   "avg": 962,
+   "avg": 2411,
    "months": [
     3850,
     0,
     0,
+    0,
+    13829,
+    430,
+    6000,
+    0,
+    0,
     0
    ],
-   "n": 1,
-   "keigo": 0,
-   "isadora": 962,
+   "n": 5,
+   "keigo": 692,
+   "isadora": 1719,
    "merchants": [
     {
      "name": "Japan Post",
-     "avg": 962,
+     "avg": 1028,
+     "n": 3,
+     "who": "Isadora"
+    },
+    {
+     "name": "GoGift",
+     "avg": 734,
      "n": 1,
      "who": "Isadora"
-    }
-   ]
-  },
-  {
-   "cat": "Admin & one-offs",
-   "group": "Health & admin",
-   "avg": 838,
-   "months": [
-    3350,
-    0,
-    0,
-    0
-   ],
-   "n": 1,
-   "keigo": 838,
-   "isadora": 0,
-   "merchants": [
+    },
     {
-     "name": "Koto driving licence centre",
-     "avg": 838,
+     "name": "Flower gift",
+     "avg": 649,
      "n": 1,
      "who": "Keigo"
     }
@@ -1062,92 +1329,104 @@ const D = {
  "top": [
   {
    "name": "Maruetsu Tsukuda",
-   "avg": 77070,
+   "avg": 71697,
    "cat": "Supermarkets",
    "who": "Isadora"
   },
   {
    "name": "Amazon Marketplace",
-   "avg": 31814,
+   "avg": 30606,
    "cat": "Amazon",
    "who": "Keigo"
   },
   {
-   "name": "Select Clinic Ginza",
-   "avg": 21175,
-   "cat": "Beauty clinic & salon",
-   "who": "Isadora"
-  },
-  {
    "name": "Zara (ITX Japan)",
-   "avg": 19885,
+   "avg": 20427,
    "cat": "Fashion",
    "who": "Isadora"
   },
   {
-   "name": "ekolu (salon)",
-   "avg": 17050,
-   "cat": "Beauty clinic & salon",
-   "who": "Isadora"
-  },
-  {
    "name": "Matsukiyo LAB",
-   "avg": 16142,
+   "avg": 17406,
    "cat": "Drugstore & supplements",
    "who": "Isadora"
   },
   {
    "name": "Meta ads",
-   "avg": 15066,
+   "avg": 16578,
    "cat": "Social media ads & followers",
    "who": "Isadora"
   },
   {
-   "name": "Apple (App Store)",
-   "avg": 13974,
-   "cat": "Apps & subscriptions",
+   "name": "IKEA",
+   "avg": 14418,
+   "cat": "Home & electronics",
    "who": "Isadora"
   },
   {
-   "name": "SHEIN",
-   "avg": 13326,
-   "cat": "Fashion",
-   "who": "Isadora"
-  },
-  {
-   "name": "iHerb",
-   "avg": 12037,
-   "cat": "Drugstore & supplements",
+   "name": "Select Clinic Ginza",
+   "avg": 14080,
+   "cat": "Beauty clinic & salon",
    "who": "Isadora"
   },
   {
    "name": "Amazon.co.jp",
-   "avg": 10240,
+   "avg": 13155,
    "cat": "Amazon",
    "who": "Keigo"
   },
   {
-   "name": "PASMO top-up",
-   "avg": 10000,
-   "cat": "Transport (daily)",
+   "name": "Tokyo Gas",
+   "avg": 12989,
+   "cat": "Utilities & telecom",
    "who": "Keigo"
+  },
+  {
+   "name": "ekolu (salon)",
+   "avg": 12870,
+   "cat": "Beauty clinic & salon",
+   "who": "Isadora"
+  },
+  {
+   "name": "Hitomi Dental",
+   "avg": 11990,
+   "cat": "Medical & dental",
+   "who": "Isadora"
+  },
+  {
+   "name": "iHerb",
+   "avg": 11852,
+   "cat": "Drugstore & supplements",
+   "who": "Isadora"
   }
  ],
  "monthly": [
   433602,
   378829,
   470321,
-  321293
+  321293,
+  477591,
+  312718,
+  565657,
+  495343,
+  436214,
+  401315
  ],
  "months": [
   "Jan",
   "Feb",
   "Mar",
-  "Apr"
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
  ],
- "total": 412265,
- "txns": 426,
- "konbiniVisits": 12.0
+ "total": 440542,
+ "txns": 1068,
+ "konbiniVisits": 12.2
 };
 const yen = n => '¥' + Math.round(n).toLocaleString('en-US');
 const k = n => n === 0 ? '¥0' : '¥' + (Math.round(n/100)/10).toLocaleString('en-US',{minimumFractionDigits:1}) + 'k';
@@ -1171,13 +1450,13 @@ const ISA_OWN = [
 
 /* discussion items */
 const DISC = [
-  {cat:'Amazon', to:25000, why:'38 Marketplace orders in four months. One checkout a week, with a 72-hour cart.'},
-  {cat:'Apps & subscriptions', to:10000, why:'Apple ¥14.0k and LAST PAGE ¥3.9k a month in small charges. Turn on purchase approval.'},
+  {cat:'Amazon', to:25000, why:'97 Marketplace orders in ten months, about ten a month. One checkout a week, with a 72-hour cart.'},
+  {cat:'Apps & subscriptions', to:10000, why:'Apple about ¥10,700 and LAST PAGE about ¥4,800 a month, across many small charges. Turn on purchase approval.'},
   {cat:'Social media ads & followers', to:0, why:'Meta ads and follower services. If this is for work, it belongs on a business card.'},
-  {cat:'Department stores & malls', to:8000, why:'Mostly Daimaru and Takashimaya. Keep for planned gifts.'},
-  {cat:'Transport (daily)', to:22000, why:'DiDi ¥7.8k a month. Taxis after 22:00 or with bags.'},
+  {cat:'Department stores & malls', to:8000, why:'LaLaport, Daimaru and Takashimaya. Keep for planned gifts.'},
+  {cat:'Transport (daily)', to:22000, why:'DiDi about ¥5,000 a month. Taxis after 22:00 or with bags.'},
   {cat:'Travel', to:10000, why:'Weekend trips here. Big trips come from the bonus.'},
-  {cat:'Home & electronics', to:8000, why:'IKEA and a hanko were one-offs. A monthly ceiling keeps it that way.'},
+  {cat:'Home & electronics', to:8000, why:'Three IKEA orders (¥144,182) and one Google Store purchase (¥71,175) sit in this average. A monthly ceiling keeps one-offs from becoming the habit.'},
   {cat:'Utilities & telecom', to:19000, why:'Check whether BIGLOBE is still needed.'},
 ];
 const store = (() => { try { return JSON.parse(localStorage.getItem('st-spend-disc') || '{}'); } catch(e) { return {}; } })();
