@@ -70,6 +70,8 @@ section{padding:80px 0;border-bottom:1px solid var(--line)}
 .mlabels{display:flex;gap:8px;margin-top:10px}
 .mlabels span{flex:1;text-align:center;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
 .caption{margin-top:18px;color:var(--ink2);font-size:13px}
+.month-scroll{overflow-x:auto}
+@media (max-width:900px){.plot,.mlabels{min-width:640px}}
 
 .cuts{display:flex;flex-direction:column;gap:14px;margin-top:8px}
 .cut{display:grid;grid-template-columns:168px 1fr 88px;grid-template-areas:"nm track amt";gap:14px;align-items:center}
@@ -186,6 +188,7 @@ footer a{color:var(--sepia)}
     <div class="idx">01 — The months</div>
     <div><h2>June was the closest.</h2><p>Yen per month of living spend on the card. The dashed line is the cap.</p></div>
   </div>
+  <div class="month-scroll">
   <div class="plot">
     <div class="tline" style="bottom:53.0%"><span>¥300,000</span></div>
     <div class="col"><div class="v num">¥434k</div><div class="bar" style="height:76.7%"></div></div>
@@ -200,6 +203,7 @@ footer a{color:var(--sepia)}
     <div class="col"><div class="v num">¥401k</div><div class="bar" style="height:70.9%"></div></div>
   </div>
   <div class="mlabels"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span></div>
+  </div>
   <p class="caption">The olive bar is June, ¥312,718. July was the high month, with IKEA and a dinner. November 1–27 is in the file and not in this average.</p>
 </div></section>
 
