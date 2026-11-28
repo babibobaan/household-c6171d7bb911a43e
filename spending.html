@@ -122,6 +122,7 @@ section{padding:88px 0;border-bottom:1px solid var(--st-line)}
 .months .target span{position:absolute;left:0;top:-9px;font-size:11px;color:var(--st-clay);letter-spacing:.08em;background:var(--st-ivory);padding:0 8px 0 0}
 .month-labels{display:flex;gap:18px;margin-top:8px}
 .month-labels span{flex:1;text-align:center;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--st-muted)}
+.month-scroll{overflow-x:auto}
 .caption{font-size:12px;color:var(--st-muted);margin-top:12px}
 
 /* discussion */
@@ -193,7 +194,7 @@ footer .mark{color:var(--st-ink)}
   .merch{grid-template-columns:minmax(0,1fr) 68px 30px 64px;gap:8px;font-size:12px}
   .merchant-list li{grid-template-columns:24px minmax(0,1fr) auto}
   .disc-row .seg{grid-column:1/-1;justify-self:start}
-  .months,.month-labels{gap:6px}
+  .months,.month-labels{gap:6px;min-width:560px}
   .months .col .v{font-size:10px}
   .month-labels span{letter-spacing:.02em;font-size:10px}
 }
@@ -257,8 +258,10 @@ footer .mark{color:var(--st-ink)}
         <div class="split-legend" id="split-legend"></div>
       </div>
       <div class="eyebrow">Monthly total vs ¥300,000</div>
+      <div class="month-scroll">
       <div class="months" id="months"></div>
       <div class="month-labels" id="month-labels"></div>
+      </div>
       <div class="caption">Yen per month, January to October. Living spend only. June was the closest month, at ¥312,718.</div>
     </div>
   </div>
