@@ -210,7 +210,7 @@ footer .wrap{display:grid;grid-template-columns:1fr 1.4fr;gap:40px}
 
 <footer><div class="wrap">
   <div><div class="mark" style="margin-bottom:14px">Sénse<small>TOKYO</small></div>Prepared for Keigo &amp; Isadora · September 2026</div>
-  <div>Sources: bank aggregator balances (26 Sep 2026); Monex ¥1,514,295 (user, Sep 2026); "Cashflow Analysis Sep 26" tab built from the Aug 26 Google Sheet; Waymo take-home = Google bank average Oct 2025–Mar 2026 until the first Waymo payslip; Brillia rent ¥335,000 less ¥11,200 management fee (2025 statements); Tokyo Star refinance payment ¥328,884; card = Amex Jan–Apr 2026 average excluding tax and business. Tax: R8 second prepayment ¥529,800 on 30 Nov 2026, as in the sheet. Not modelled: a possible July 2027 prepayment (about ¥353k if the R8 return looks like R7), which depends on the R8 return. Rakuten, Visa Saison and PayPal are not modelled.</div>
+  <div>Sources: bank aggregator balances (26 Sep 2026); Monex ¥1,514,295 (user, Sep 2026); "Cashflow Analysis Sep 26" tab built from the Aug 26 Google Sheet; Waymo take-home = Google bank average Oct 2025–Mar 2026 until the first Waymo payslip; Brillia rent ¥335,000 less ¥11,200 management fee (2025 statements); Tokyo Star refinance payment ¥328,884; card = Amex Jan–Oct 2026 average excluding tax and business. Tax: R8 second prepayment ¥529,800 on 30 Nov 2026, as in the sheet. Not modelled: a possible July 2027 prepayment (about ¥353k if the R8 return looks like R7), which depends on the R8 return. Rakuten, Visa Saison and PayPal are not modelled.</div>
 </div></footer>
 
 <script>
@@ -219,7 +219,7 @@ const k = n => (n<0?'−':'') + '¥' + (Math.abs(n)>=1e6 ? (Math.abs(n)/1e6).toF
 
 const BAL = {sbi:208424, chiba:2285009, tokyostar:1132462, smbc:206675, resona:73401, rakuten:275, sbj:21, bitflyer:5298746, monex:1514295};
 const LOAN = -112595638;
-const CARD = {base:412264, plan:277605};
+const CARD = {base:440542, plan:308259};
 const M = { salary:782959, rent:323800, bonus:1677165, brilliaLoan:328884, brilliaBills:55738, loan2805:310000, mgmt2805:64000,
             atm:40000, tax:529800, taxJul:353200, scholarship:12535, subcard:3059 };
 M.monexShare = Math.round(M.bonus/2);
@@ -261,7 +261,7 @@ function drawKpis(){
   document.getElementById('k-net').textContent = yen(m.net);
   document.getElementById('k-net-box').className = 'kpi ' + (m.net<0?'bad':'good');
   document.getElementById('scenario-note').textContent = scenario==='base'
-    ? `Card at today's ${yen(CARD.base)} a month (Jan–Apr average).`
+    ? `Card at today's ${yen(CARD.base)} a month (Jan–Oct average).`
     : `Card at the agreed ${yen(CARD.plan)} a month from the spending dashboard.`;
   document.querySelectorAll('#scenario button').forEach(b => b.classList.toggle('on', b.dataset.v===scenario));
 }
@@ -359,7 +359,7 @@ function drawTable(){
     ['Brillia rent (net of 3% fee)', M.rent, 'Tokyo Star'],
     ['Bonus ÷ 12', M.bonus/12, `SBI Shinsei · ${yen(M.bonus)} in March`],
     ['grp','Money out'],
-    ['Main card (Amex)', -card(), scenario==='base'?'Jan–Apr average':'Agreed plan'],
+    ['Main card (Amex)', -card(), scenario==='base'?'Jan–Oct average':'Agreed plan'],
     ['2805 loan', -M.loan2805, 'SBI Shinsei · 26th'],
     ['Brillia refinance payment', -M.brilliaLoan, 'Tokyo Star · 26th'],
     ['2805 management fee', -M.mgmt2805, 'SBI Shinsei'],
